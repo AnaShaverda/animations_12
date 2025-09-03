@@ -1,0 +1,243 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+.container {
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+  margin: 100px auto;
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-transition: background-color 2s linear 0.2s;
+  -o-transition: background-color 2s linear 0.2s;
+  transition: background-color 2s linear 0.2s;
+  background-color: red;
+  /* opacity: 0.2; */
+}
+.container:hover {
+  background-color: yellow;
+  opacity: 1;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%) rotate(0deg) scale(2);
+  -ms-transform: translate(-50%, -50%) rotate(0deg) scale(2);
+  transform: translate(-50%, -50%) rotate(0deg) scale(2);
+  /* transition-property: all;
+  transition-duration: 2s;
+  transition-delay: 0.1s;
+  transition-timing-function: linear; */
+  -webkit-transition: all 2s linear 0.2s;
+  -o-transition: all 2s linear 0.2s;
+  transition: all 2s linear 0.2s;
+}
+.box:hover {
+  -webkit-transform: translate(-50%, -50%) rotate(45deg) scale(2);
+  -ms-transform: translate(-50%, -50%) rotate(45deg) scale(2);
+  transform: translate(-50%, -50%) rotate(45deg) scale(2);
+  color: white;
+  background-color: blue;
+  border-radius: 50%;
+}
+.animated {
+  width: 400px;
+  height: 400px;
+  margin: 20px auto;
+  background-color: green;
+  -webkit-animation-name: changeColor;
+  animation-name: changeColor;
+  -webkit-animation-duration: 2s;
+  animation-duration: 2s;
+  -webkit-animation-delay: 1s;
+  animation-delay: 1s;
+  -webkit-animation-iteration-count: 3;
+  animation-iteration-count: 3;
+  position: relative;
+}
+.logo {
+  width: 100px;
+  position: absolute;
+  -webkit-animation-name: animatedLogo;
+  animation-name: animatedLogo;
+  -webkit-animation-duration: 2s;
+  animation-duration: 2s;
+  -webkit-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+  -webkit-animation-timing-function: linear;
+  animation-timing-function: linear;
+  /* animation-direction: alternate; */
+  -webkit-filter: brightness(100%);
+  filter: brightness(100%);
+}
+
+@-webkit-keyframes changeColor {
+  from {
+    background-color: green;
+  }
+  to {
+    background-color: red;
+  }
+}
+
+@keyframes changeColor {
+  from {
+    background-color: green;
+  }
+  to {
+    background-color: red;
+  }
+}
+
+/* @keyframes animatedLogo {
+  from {
+    left: 0;
+  }
+  to {
+    right: 0;
+  }
+} */
+/* 
+@keyframes animatedLogo {
+  0% {
+    top: 0;
+    left: 0;
+    transform: rotate(0deg);
+  }
+  25% {
+    top: 0;
+    left: calc(400px - 100px);
+    transform: rotate(45deg);
+  }
+  50% {
+    top: calc(400px - 100px);
+    left: calc(400px - 100px);
+    transform: rotate(90deg);
+  }
+  75% {
+    top: calc(400px - 100px);
+    left: 0;
+    transform: rotate(125deg);
+  }
+  100% {
+    top: 0;
+    left: 0;
+    transform: rotate(270deg);
+  }
+} */
+
+@-webkit-keyframes animatedLogo {
+  0% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+  }
+  25% {
+    -webkit-transform: translate(calc(400px - 100px));
+    transform: translate(calc(400px - 100px));
+  }
+  50% {
+    -webkit-transform: translate(calc(400px - 100px), calc(400px - 100px));
+    transform: translate(calc(400px - 100px), calc(400px - 100px));
+  }
+  75% {
+    -webkit-transform: translate(0, calc(400px - 100px));
+    transform: translate(0, calc(400px - 100px));
+  }
+  100% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes animatedLogo {
+  0% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+  }
+  25% {
+    -webkit-transform: translate(calc(400px - 100px));
+    transform: translate(calc(400px - 100px));
+  }
+  50% {
+    -webkit-transform: translate(calc(400px - 100px), calc(400px - 100px));
+    transform: translate(calc(400px - 100px), calc(400px - 100px));
+  }
+  75% {
+    -webkit-transform: translate(0, calc(400px - 100px));
+    transform: translate(0, calc(400px - 100px));
+  }
+  100% {
+    -webkit-transform: translate(0, 0);
+    transform: translate(0, 0);
+  }
+}
+
+.img {
+  width: 64px;
+  height: 64px;
+  -webkit-animation: rotate 2s ease infinite;
+  animation: rotate 2s ease infinite;
+  -webkit-filter: blur(5px);
+  filter: blur(5px);
+  box-shadow: 7px 1px 5px 8px rgba(0, 0, 0, 0.18);
+  -webkit-box-shadow: 7px 1px 5px 8px rgba(0, 0, 0, 0.18);
+  -moz-box-shadow: 7px 1px 5px 8px rgba(0, 0, 0, 0.18);
+  -webkit-filter: drop-shadow(16px 16px 20px red) invert(75%);
+  filter: drop-shadow(16px 16px 20px red) invert(75%);
+}
+
+@-webkit-keyframes rotate {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  25% {
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+  }
+  50% {
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+  }
+  75% {
+    -webkit-transform: rotate(270deg);
+    transform: rotate(270deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotate {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  25% {
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+  }
+  50% {
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+  }
+  75% {
+    -webkit-transform: rotate(270deg);
+    transform: rotate(270deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
